@@ -7,6 +7,7 @@ Dangerous Systems Patches: Brings Dangerous systems into the modern era by intro
 -The "Star" Kerbstein nozzle is now a Magnetoplasmadynamic engine. This model has improved thrust and ISP when compared to similar engines from Near Future Propulsion, but requires cooling and a lot more electric charge.
 -The "Lightning" thermojet is now a fusion-based jet which guzzles intake atm and fusion fuel. This engine also receives a new closed cycle mode, waterfall FX (Requires Stock Waterfall FX), and systemheat configs, so be sure to pack radiators!
 
+
 ### DEPENDANCIES:
 Far Future Technologies
 System Heat
@@ -17,4 +18,4 @@ Rational Resources Nuclear Family (OPTIONAL, For Gear-shifting Kerbstein nozzles
 
 ### Credits:
 - [@JadeOfMaar](https://github.com/JadeOfMaar) for providing many configs.
-- musdancat for originally developing Dangerous Systems (https://spacedock.info/profile/musdancat)
+- [musdancat](https://spacedock.info/profile/musdancat) for originally developing Dangerous Systems 
